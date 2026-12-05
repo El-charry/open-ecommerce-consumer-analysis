@@ -1,0 +1,9 @@
+# Raw data: download from Harvard Dataverse (see README). Too large for GitHub.
+*.csv
+*.zip
+# Power BI file: contains row-level survey data; the PDF export is published instead.
+*.pbix
+# Windows / editors
+Thumbs.db
+desktop.ini
+.vscode/
